@@ -1,78 +1,79 @@
 # EPL Team Style Analysis & Match Prediction System
 
-![AWS](https://img.shields.io/badge/AWS-Database%20Projects-232F3E?logo=amazonaws&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-Relational%20Database-4479A1?logo=mysql&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-DDL%20%7C%20DML-CC2927)
-![ER Modeling](https://img.shields.io/badge/ER-Modeling-0A66C2)
-![Normalization](https://img.shields.io/badge/3NF-Normalization-6A1B9A)
-![Relational Design](https://img.shields.io/badge/Relational-Design-1E88E5)
-![Schema Architecture](https://img.shields.io/badge/Schema-Architecture-2E7D32)
-![PK/FK Constraints](https://img.shields.io/badge/PK%2FFK-Constraints-795548)
-![Junction Tables](https://img.shields.io/badge/Many--to--Many-Junction%20Tables-00897B)
-![Data Modeling](https://img.shields.io/badge/Data-Modeling-FF7043)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![K-Means](https://img.shields.io/badge/K--Means-Clustering-2563EB?style=flat-square)
+![PCA](https://img.shields.io/badge/PCA-Dimensionality%20Reduction-7C3AED?style=flat-square)
+![Sports Analytics](https://img.shields.io/badge/Sports-Analytics-15803D?style=flat-square)
+![Statistical Analysis](https://img.shields.io/badge/Statistical-Analysis-475569?style=flat-square)
+![Machine Learning](https://img.shields.io/badge/Machine-Learning-DC2626?style=flat-square)
 
-![EPL Team Styles PCA](screenshot/epl_pca_team_styles.png)
+## Project Overview
 
-This project applies unsupervised machine learning (KMeans clustering)
-to identify playing style patterns among English Premier League teams
-based on match-level performance statistics.
+A football analytics project designed to identify English Premier League team playing styles through statistical analysis, unsupervised machine learning, and dimensionality reduction.
 
----
+The project explores how team-level performance indicators can be transformed into interpretable tactical profiles.
 
-## 📌 Project Overview
-This project applies unsupervised machine learning (KMeans clustering) to identify playing style patterns among English Premier League teams based on match-level performance statistics, supporting data-driven tactical analysis and team profiling.
+## Research Objectives
 
----
+- Identify distinct Premier League team playing styles
+- Compare multidimensional team performance indicators
+- Apply unsupervised machine learning to team segmentation
+- Visualize relationships between tactical profiles
+- Establish a foundation for future match outcome prediction
 
-## 🔍 Methodology
-- Feature engineering from match-level data
-- Team-level aggregation of performance metrics
-- Standardization and KMeans clustering
-- Cluster interpretation and style labeling
-- PCA-based visualization for cluster validation
+## Analytical Methodology
 
----
+1. Team-level data preparation
+2. Performance feature selection
+3. Feature standardization
+4. K-Means clustering
+5. Principal Component Analysis
+6. Cluster interpretation and visualization
 
-## 📊 Key Insights
-- Teams naturally cluster into four playing styles:
-  - Attacking
-  - Balanced
-  - Aggressive
-  - Struggling / Passive
-- PCA visualization explains ~87% of variance, showing clear separation between styles.
-- High attacking output is relatively rare across the league.
+## Team Style Clustering
 
----
+The clustering analysis identifies four reported team-style groups:
 
-## 🛠 Tech Stack
-- Python
-- Pandas, NumPy
-- Scikit-learn
-- Matplotlib
+| Cluster | Tactical Interpretation |
+|---|---|
+| Attacking | Attack-oriented performance profile |
+| Balanced | Relatively balanced team characteristics |
+| Aggressive | Aggressive playing-style indicators |
+| Struggling / Passive | Lower-performing or passive characteristics |
 
----
+These labels represent analytical interpretations of the observed clusters rather than official tactical classifications.
 
-## 📁 Files
-- `EPL Team Style Analysis & Match Prediction System.ipynb`: Main analysis notebook
-- `README.md`: Project documentation
+## Principal Component Analysis
 
----
+![PCA Team Styles](screenshot/epl_pca_team_styles.png)
 
-## 🚀 Future Improvements
-- Multi-season data integration
-- Tactical features (pressing intensity, pass networks)
-- Match outcome prediction models
+The reported PCA analysis retains approximately 87% of the variance within the selected components, providing a lower-dimensional representation of team performance characteristics.
 
----
+## Applications
 
-## 📁 Project Structure
+- Football team performance benchmarking
+- Tactical profile comparison
+- Opponent analysis
+- Sports data visualization
+- Analytical scouting support
 
-```
+## Project Scope
 
-project/
-├── data/                 # Raw & processed EPL datasets
-├── notebooks/            # EDA, clustering, modeling notebooks
-├── dashboard/            # Tableau or Streamlit dashboards
-└── README.md             # Project documentation
+The current documented analysis focuses on team-style clustering and dimensionality reduction.
 
-```
+Match outcome prediction represents a proposed extension of this analytical framework and should not be interpreted as a fully validated predictive system.
+
+## Future Development
+
+- Historical match-level feature engineering
+- Time-aware predictive model validation
+- Match outcome probability estimation
+- Comparison against baseline prediction methods
+
+## Author
+
+Hyuntae Park
+
+[Professional Portfolio](https://hyuntaepark-gh.github.io/)
